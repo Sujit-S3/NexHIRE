@@ -1,0 +1,32 @@
+{
+  "name": "nexhire",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test tests/unit.test.js",
+    "test:browser": "node tests/browser.js",
+    "test:routes": "node tests/routes.js",
+    "lint": "eslint .",
+    "format:check": "prettier --check ."
+  },
+  "dependencies": {
+    "@fontsource/inter": "^5.2.0",
+    "@fontsource/space-grotesk": "^5.2.0",
+    "bootstrap": "^5.3.3",
+    "bootstrap-icons": "^1.11.3",
+    "chart.js": "^4.4.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "axe-core": "^4.10.0",
+    "eslint": "^9.39.5",
+    "globals": "^16.5.0",
+    "playwright": "^1.55.0",
+    "prettier": "^3.10.2",
+    "vite": "^6.4.0"
+  }
+}

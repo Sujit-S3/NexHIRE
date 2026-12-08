@@ -1,0 +1,75 @@
+.skeleton {
+  height: 260px;
+  margin-block: 48px;
+  border-radius: 16px;
+  background: linear-gradient(
+    110deg,
+    var(--soft) 28%,
+    var(--surface) 45%,
+    var(--soft) 62%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1s ease-in-out infinite;
+}
+@keyframes arrive {
+  from {
+    opacity: 0;
+    transform: translateY(7px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes shimmer {
+  to {
+    background-position: -200% 0;
+  }
+}
+main > *,
+.hero-copy,
+.workspace aside,
+.notice,
+dialog[open] {
+  animation: arrive 0.27s ease-out;
+}
+.primary,
+.btn-secondary,
+.outline-link,
+.category {
+  transition:
+    filter 0.15s,
+    transform 0.15s,
+    box-shadow 0.15s;
+}
+.primary:active,
+.btn-secondary:active {
+  transform: translateY(1px);
+}
+.steps li,
+progress {
+  transition: all 0.2s;
+}
+.loading:empty,
+.loading[aria-busy="true"]:before {
+  content: "";
+  display: block;
+  height: 5px;
+  background: linear-gradient(
+    100deg,
+    var(--soft),
+    var(--lavender),
+    var(--soft)
+  );
+  background-size: 200% 100%;
+  animation: shimmer 0.85s linear infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *:before,
+  *:after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
