@@ -62,7 +62,7 @@ export function login() {
     { class: "auth-panel" },
     eyebrow("CANDIDATE WORKSPACE"),
     el("h1", {}, "Welcome back"),
-    el("p", {}, "Sign in to save opportunities and track your applications."),
+    el("p", {}, "Sign in with fictional credentials to save roles and track simulated applications."),
     form,
     button(
       [icon("person-circle"), " Explore with demo account"],

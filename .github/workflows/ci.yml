@@ -1,0 +1,39 @@
+name: NexHIRE CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - run: npm test
+      - run: npm run build
+      - name: Verify honest static preview metadata
+        run: |
+          grep -q 'name="robots" content="noindex,nofollow"' dist/index.html
+          grep -q 'Educational prototype:' dist/index.html
+          grep -q 'User-agent: \*' dist/robots.txt
+      - run: npx playwright install --with-deps chromium
+      - name: Verify production preview in Chromium
+        run: |
+          npm run preview -- --host 127.0.0.1 --port 4173 --strictPort > /tmp/nexhire-preview.log 2>&1 &
+          server_pid=$!
+          trap 'kill "$server_pid" || true' EXIT
+          for attempt in {1..30}; do
+            if curl -fsS http://127.0.0.1:4173/ >/dev/null; then break; fi
+            sleep 1
+          done
+          curl -fsS http://127.0.0.1:4173/robots.txt | grep -q 'User-agent: \*'
+          npm run test:browser
+          npm run test:routes

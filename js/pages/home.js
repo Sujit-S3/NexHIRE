@@ -37,7 +37,7 @@ export function home() {
           "div",
           { class: "hero-kicker" },
           el("span", { class: "pulse-dot" }),
-          "CAREER DISCOVERY PLATFORM",
+          "CAREER DISCOVERY PROTOTYPE",
         ),
         el(
           "h1",
@@ -51,7 +51,7 @@ export function home() {
         el(
           "p",
           {},
-          "Discover meaningful work with teams that value what you bring.",
+          "Explore fictional roles and practise the candidate journey.",
         ),
         search,
         el(
@@ -96,7 +96,7 @@ export function home() {
         "div",
         {},
         el("h2", {}, "Featured opportunities"),
-        el("p", {}, "A curated selection of roles from teams worth exploring."),
+        el("p", {}, "A sample selection of fictional opportunities."),
       ),
       link(["View all jobs ", icon("arrow-up-right")], "/jobs", "outline-link"),
     ),
@@ -211,7 +211,7 @@ export function home() {
               "p",
               {},
               jobs.length +
-                " open roles · " +
+                " sample roles · " +
                 companies.length +
                 " companies · " +
                 categories.length +
