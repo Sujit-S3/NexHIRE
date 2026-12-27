@@ -64,3 +64,6 @@ Saved job IDs, job/status timelines, notifications, structured filter preference
 Run `npm test` for the validation and catalogue suite. Build and start the preview server, then use a second terminal to run `npm run test:browser` and `node tests/routes.js`. The scripts default to http://127.0.0.1:4173 and detect a local Windows Chrome or Edge installation. Elsewhere set `CHROME_PATH` or install Playwright Chromium using `npx playwright install chromium`. Set `HIRE_URL` to test a different origin.
 
 See [the test report](TEST_REPORT.md), [Task 4 checklist](TASK_4_COMPLETION.md) and [product brief](PRODUCT.md).
+
+---
+Made by Surya Sujit Sanapala as part of my Cognifyz internship tasks. [GitHub](https://github.com/Sujit-S3)
