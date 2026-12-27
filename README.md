@@ -1,8 +1,12 @@
-# HIRE
+# NexHIRE
 
 **Your Skills. Your Future. Your Opportunity.**
 
-A responsive, client-side recruitment portal built for Cognifyz Technologies Task 4. Explore 32 fictional roles at eight companies, build a shortlist, complete a four-step application and track simulated hiring decisions. The interface uses native ES modules, Bootstrap 5 Reboot, Bootstrap Icons, locally served Google Fonts and Chart.js.
+A responsive, client-side recruitment portal (branded **HIRE** in the interface) built for Cognifyz Technologies Task 4. Explore 32 fictional roles at eight companies, build a shortlist, complete a four-step application and track simulated hiring decisions. The interface uses native ES modules, Bootstrap 5 Reboot, Bootstrap Icons, locally served Google Fonts and Chart.js.
+
+## Demo status
+
+No public live demo is linked from this repository yet, and the app is an educational prototype with fictional companies, roles and candidate data only — it is not a real hiring service. Run it locally with the steps below, or deploy the static build to Vercel (using the supplied `vercel.json`) or Netlify as described under Run locally.
 
 ## Run locally
 
