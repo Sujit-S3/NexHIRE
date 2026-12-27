@@ -71,3 +71,13 @@ See [the test report](TEST_REPORT.md), [Task 4 checklist](TASK_4_COMPLETION.md) 
 
 ---
 Made by Surya Sujit Sanapala as part of my Cognifyz internship tasks. [GitHub](https://github.com/Sujit-S3)
+
+## Verified interface walkthrough
+
+Actual screenshots from an isolated local build of the recruitment coursework prototype. All listings, demo accounts and candidate details are fictional; the application uses browser storage and does not contact recruiters or use a backend.
+
+![NexHIRE homepage](docs/media/start.jpg)
+
+![Fictional job listings and filters](docs/media/jobs.jpg)
+
+![Validation feedback for the sample application](docs/media/validation.jpg)
